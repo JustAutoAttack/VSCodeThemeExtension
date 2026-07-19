@@ -1,0 +1,12 @@
+# Comment
+[owner]
+name = "Alice"
+age  = 30
+
+[settings]
+theme         = "Cypher Dark"
+notifications = true
+
+[servers]
+alpha = "192.168.1.1"
+beta  = { workspace = true }

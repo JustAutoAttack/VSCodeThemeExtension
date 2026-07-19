@@ -1,0 +1,27 @@
+{
+	"name": "custom",
+	"displayName": "Custom Theme",
+	"description": "A logic-first syntax theme engineered for cognitive leverage and structural clarity.",
+	"version": "1.0.0",
+	"publisher": "me",
+	"engines": {
+		"vscode": "^1.110.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Cypher Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/cypher_dark.json"
+			},
+			{
+				"label": "Sakura Light",
+				"uiTheme": "vs",
+				"path": "./themes/sakura_light.json"
+			}
+		]
+	}
+}

@@ -1,0 +1,21 @@
+/* Comment */
+:root {
+	--main-color: #ff007b;
+}
+
+body {
+	background-color: var(--main-color);
+	color: #ffffff;
+}
+
+.container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+@media screen and (max-width: 600px) {
+	.container {
+		flex-direction: column;
+	}
+}

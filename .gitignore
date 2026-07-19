@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# --- VS Code ---
+.vscode/
+# Note: If sharing workspace-specific settings, 
+# remove the .vscode/ line above and uncomment the line below:
+# !.vscode/settings.json
+
+# --- OS Generated ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Extension Development ---
+# If using a Node.js wrapper or dependencies
+node_modules/
+package-lock.json
+out/
